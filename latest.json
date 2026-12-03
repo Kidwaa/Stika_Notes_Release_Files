@@ -1,22 +1,22 @@
 {
-  "version": "0.7.7",
-  "notes": "The buttons on your notes stay where you can see them.",
-  "pub_date": "2026-12-01T00:54:41Z",
+  "version": "0.7.8",
+  "notes": "Notes stay on the screen you drag them to, and Move to Desktop names desktops the way Mission Control does.",
+  "pub_date": "2026-12-03T01:23:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/updates/Stika-Notes-0.7.7-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjBVRlRIbDdYc2R3Q2tZZnFyM28rOXFISDNhOHl2V2FNd2V3M3kxbzVVbGZiYVBmQ2xSWjdhcFFuMVNNRnRIK1NTUzdPaS9jMnh6TXBIT1JuL3krN0dOL21kTVFWd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2NDgxCWZpbGU6U3Rpa2EtTm90ZXMtMC43LjctbWFjLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuNwpxcUx0WHFlb1ZKV0Z6OTdCUEVEV1ZmcTJDZXdMMzl2QkJZbmNKUlkrMXFqcmFMTFpsTnR1SjlHMzY2U3lHRUt4Y1IzemtlN2tYTU1HNWt5OEt3eHVDUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/updates/Stika-Notes-0.7.8-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjBVRlRIbDdYc2RpK2JZQ0w0Yk1WMUVkeGE1TW1FcTZXODJFaHBpNjBIcTNyYU1lN1RNTG9uNzRWN1dPNnB5d0VuRmpLZjZuTm1RYWE1S21VRzF4Z1JGMFFEL1pZZkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxMDA1CWZpbGU6U3Rpa2EtTm90ZXMtMC43LjgtbWFjLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuOApJTUlTaUtJNXhPSllyYm5uQUloUGpwMFhzMDFwYmRWQi93NWdWQVdkUlNSSGZFVzJJdnBNU2JSUExXOVV5dkNtRDUrZUtWVVFOSGVRQVRmTUk1R0dBQT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/updates/Stika-Notes-0.7.7-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjBVRlRIbDdYc2R3Q2tZZnFyM28rOXFISDNhOHl2V2FNd2V3M3kxbzVVbGZiYVBmQ2xSWjdhcFFuMVNNRnRIK1NTUzdPaS9jMnh6TXBIT1JuL3krN0dOL21kTVFWd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2NDgxCWZpbGU6U3Rpa2EtTm90ZXMtMC43LjctbWFjLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuNwpxcUx0WHFlb1ZKV0Z6OTdCUEVEV1ZmcTJDZXdMMzl2QkJZbmNKUlkrMXFqcmFMTFpsTnR1SjlHMzY2U3lHRUt4Y1IzemtlN2tYTU1HNWt5OEt3eHVDUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/updates/Stika-Notes-0.7.8-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjBVRlRIbDdYc2RpK2JZQ0w0Yk1WMUVkeGE1TW1FcTZXODJFaHBpNjBIcTNyYU1lN1RNTG9uNzRWN1dPNnB5d0VuRmpLZjZuTm1RYWE1S21VRzF4Z1JGMFFEL1pZZkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxMDA1CWZpbGU6U3Rpa2EtTm90ZXMtMC43LjgtbWFjLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuOApJTUlTaUtJNXhPSllyYm5uQUloUGpwMFhzMDFwYmRWQi93NWdWQVdkUlNSSGZFVzJJdnBNU2JSUExXOVV5dkNtRDUrZUtWVVFOSGVRQVRmTUk1R0dBQT09Cg=="
     }
   },
   "downloads": {
     "mac": {
-      "file": "Stika-Notes-0.7.7-mac.dmg",
-      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/downloads/Stika-Notes-0.7.7-mac.dmg",
-      "size": 6597672
+      "file": "Stika-Notes-0.7.8-mac.dmg",
+      "url": "https://raw.githubusercontent.com/Kidwaa/Stika_Notes_Release_Files/main/downloads/Stika-Notes-0.7.8-mac.dmg",
+      "size": 6602712
     }
   }
 }
